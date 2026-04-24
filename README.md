@@ -67,11 +67,9 @@ In the Claw4Science study, the semantic soft checks were independently scored by
 
 ## Full-Scale Results
 
-Before creating this lightweight release kit, we applied the same evaluation pipeline to the full Claw4Science skill collection, covering roughly 2,100 skills. Two overview figures from that larger evaluation are included here for reference.
+We applied the same evaluation pipeline to the full Claw4Science skill collection, covering roughly 2,100 skills. 
 
-### Sequential Filtering Waterfall
-
-This figure shows how many skills remain after each rubric criterion is applied in sequence.
+The following sequential filtering waterfall figure shows how many skills remain after each rubric criterion is applied in sequence.
 
 ![Sequential filtering waterfall](assets/results/skill-rubric-criterion-waterfall.png)
 
