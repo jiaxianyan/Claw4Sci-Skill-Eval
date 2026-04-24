@@ -65,6 +65,16 @@ The guiding principle is simple: effective skills should be **concise, standardi
 
 In the Claw4Science study, the semantic soft checks were independently scored by GPT-5.4, Claude Sonnet 4.6, and Gemini 3.1 Flash-Lite, with final labels assigned by majority vote. On a benchmark set of 100 skills, this scheme achieved **92.63% agreement** with human expert judgments.
 
+## Full-Scale Results
+
+Before creating this lightweight release kit, we applied the same evaluation pipeline to the full Claw4Science skill collection, covering roughly 2,100 skills. Two overview figures from that larger evaluation are included here for reference.
+
+### Sequential Filtering Waterfall
+
+This figure shows how many skills remain after each rubric criterion is applied in sequence.
+
+![Sequential filtering waterfall](assets/results/skill-rubric-criterion-waterfall.png)
+
 ## Requirements
 
 ### Python
