@@ -1,0 +1,34 @@
+[
+  {
+    "name": "academic-paper-reviewer",
+    "desc": "--- name: academic-paper-reviewer description: \"Multi-perspective academic paper review with dynamic reviewer personas. Simulates 5 independent reviewers (EIC + 3 peer reviewers + Devil's Advocate) wi",
+    "cat": "Academic Writing / LaTeX",
+    "hub": "Imbad0202/academic-research-skills",
+    "link": "https://github.com/Imbad0202/academic-research-skills/tree/main/./academic-paper-reviewer",
+    "local_path": "skill-survey-repos/Imbad0202/academic-research-skills/academic-paper-reviewer"
+  },
+  {
+    "name": "academic-paper",
+    "desc": "--- name: academic-paper description: \"12-agent academic paper writing pipeline. 10 modes (full/plan/outline/revision/revision-coach/abstract/lit-review/format-convert/citation-check/disclosure). 6 pa",
+    "cat": "Academic Writing / LaTeX",
+    "hub": "Imbad0202/academic-research-skills",
+    "link": "https://github.com/Imbad0202/academic-research-skills/tree/main/./academic-paper",
+    "local_path": "skill-survey-repos/Imbad0202/academic-research-skills/academic-paper"
+  },
+  {
+    "name": "academic-pipeline",
+    "desc": "--- name: academic-pipeline description: \"Orchestrator for the full academic research pipeline: research -> write -> integrity check -> review -> revise -> re-review -> re-revise -> final integrity ch",
+    "cat": "Literature Search & Review",
+    "hub": "Imbad0202/academic-research-skills",
+    "link": "https://github.com/Imbad0202/academic-research-skills/tree/main/./academic-pipeline",
+    "local_path": "skill-survey-repos/Imbad0202/academic-research-skills/academic-pipeline"
+  },
+  {
+    "name": "deep-research",
+    "desc": "--- name: deep-research description: \"Universal deep research agent team. 13-agent pipeline for rigorous academic research on any topic. 7 modes: full research, quick brief, paper review, lit-review, ",
+    "cat": "Literature Search & Review",
+    "hub": "Imbad0202/academic-research-skills",
+    "link": "https://github.com/Imbad0202/academic-research-skills/tree/main/./deep-research",
+    "local_path": "skill-survey-repos/Imbad0202/academic-research-skills/deep-research"
+  }
+]
